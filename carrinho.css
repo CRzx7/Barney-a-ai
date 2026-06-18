@@ -1,0 +1,113 @@
+:root {
+    --roxo-principal: #6c006f;
+    --verde-detalhe: #00a843;
+    --branco: #ffffff;
+    --cinza-claro: #f4f4f4;
+    --texto-escuro: #333333;
+    --cinza-botao: #6c757d;
+}
+
+/* Configuração do fundo da tela para centralizar a caixinha */
+body {
+  background-color: var(--roxo-principal); /* Ou o seu gradiente de fundo */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Arial', sans-serif;
+}
+
+/* A caixa branca do Carrinho (.cart-container) */
+.cart-container {
+  background-color: var(--branco);
+  width: 100%;
+  max-width: 450px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  padding: 30px 25px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Título principal (h2) */
+.cart-container h2 {
+  color: var(--roxo-principal);
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0 0 25px 0;
+}
+
+/* Lista onde os itens do carrinho vão aparecer via JavaScript */
+#cart-items-list {
+  margin-bottom: 20px;
+  text-align: left;
+  color: var(--texto-escuro);
+}
+
+/* Caixa com o valor total (.total) */
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--cinza-claro);
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--texto-escuro);
+}
+
+/* O número do preço destacado em verde (#cart-total-price) */
+#cart-total-price {
+  color: var(--verde-detalhe);
+  font-size: 22px;
+}
+
+/* Container que segura os botões */
+.cart-container div:last-of-type {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Botão Confirmar Compra (.checkout-btn) */
+.checkout-btn {
+  background-color: var(--verde-detalhe);
+  color: var(--branco);
+  border: none;
+  border-radius: 6px;
+  padding: 14px 0;
+  width: 100%;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  order: 1; /* Faz ele ficar em cima, caso queira priorizar */
+  transition: background-color 0.2s;
+}
+
+.checkout-btn:hover {
+  background-color: #008f37;
+}
+
+/* Botão Limpar Carrinho (.clean-btn) */
+.clean-btn {
+  background-color: transparent;
+  color: var(--cinza-botao);
+  border: 2px solid var(--cinza-claro);
+  border-radius: 6px;
+  padding: 12px 0;
+  width: 100%;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  order: 2;
+  transition: all 0.2s;
+}
+
+.clean-btn:hover {
+  background-color: var(--cinza-claro);
+  color: var(--texto-escuro);
+}

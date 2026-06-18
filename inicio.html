@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barney Açaí - O sabor da diversão!</title>
+    <link rel="stylesheet" href="inicio.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Barney <span>Açaí</span></div>
+        <nav>
+            <a href="index.html">Bem-vindo</a>
+            <a href="#inicio">Início</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#contato">Contato</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="avaliação.html">Avaliação</a>
+        </nav>
+        <div class="carrinho-icone">
+            <a href="carrinho.html">🛒 <span id="contador-carrinho">0</span></a>
+        </div>
+    </header>
+
+    <section class="hero" id="inicio">
+        <h1>Bem-vindo ao Barney Açaí!</h1>
+        <p>O açaí mais cremoso e recheado da região direto na sua casa.</p>
+        <a href="exclusivo.html" class="btn-pedir">EXCLUSIVO</a>
+    </section>
+
+    <section class="cardapio" id="cardapio">
+        <h2>Nossos Copos Mais Pedidos</h2>
+
+        <div class="grid-produtos">
+
+            <div class="card-produto">
+                <div class="foto-produto">
+                    <img src="Imagens/AÇAÍ SEGURANDO.png" alt="Barney Classic">
+                </div>
+
+                <div class="detalhes-produto">
+                    <span class="categoria-produto">Açaí Tradicional 400ml</span>
+
+                    <h3>Barney Classic</h3>
+                    <p>Açaí puro, banana fatiada e muito leite em pó.</p>
+                    <div class="preco">R$ 15,00</div>
+                    <button class="btn-comprar" data-nome="Barney Classic" data-preco="15.00">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+               <div class="card-produto">
+                <div class="foto-produto">
+                    <img src="Imagens/barney grande.png" alt="Barney Classic" class="Barneypremiummonstro">
+                </div>
+
+                <div class="detalhes-produto">
+                    <span class="categoria-produto">Açaí Tradicional 600ml</span>
+
+                    <h3>Barney Premium</h3>
+                    <p>Açaí puro, morango, leite condensado, Nutella e Ovomaltine.</p>
+                    <div class="preco">R$ 25,00</div>
+                    <button class="btn-comprar" data-nome="Barney Premium" data-preco="25.00">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="card-produto">
+                <div class="foto-produto">
+                    <img src="Imagens/mostro sem fundo.png" alt="Barney Classic" class="Barneypremiummonstro">
+                </div>
+
+                <div class="detalhes-produto">
+                    <span class="categoria-produto">Açaí Monstro 800ml</span>
+
+                    <h3>Barney mostro</h3>
+                    <p>Açaí puro, morango, uva, leite condensado, leite em pó e fini.</p>
+                    <div class="preco">R$ 35,00</div>
+                    <button class="btn-comprar" data-nome="Barney Monstro" data-preco="35.00">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato" class="rodape">
+        <p><b>&copy; 2026 Barney Açaí</b></p>
+        <p><strong>Telefone / WhatsApp: (16) 98765-4321</strong></p>
+        <p><b>Instagram: Barney.fn7</b></p>
+    </footer>
+
+    <script src="inicio.js"></script>
+</body>
+
+</html>

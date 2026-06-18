@@ -1,0 +1,366 @@
+:root {
+    --roxo-principal: #6c006f;
+    --verde-detalhe: #00a843;
+    --branco: #ffffff;
+    --cinza-claro: #f4f4f4;
+    --texto-escuro: #333333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--cinza-claro);
+    color: var(--texto-escuro);
+    scroll-behavior: smooth;
+}
+
+header {
+    background-color: var(--roxo-principal);
+    color: var(--branco);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 5px solid var(--verde-detalhe);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--verde-detalhe);
+}
+
+nav a {
+    color: var(--cinza-claro);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--verde-detalhe);
+}
+
+.carrinho-icone {
+    background-color: var(--verde-detalhe);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--roxo-principal) 60%, var(--verde-detalhe));
+    color: var(--branco);
+    padding: 90px 20px;
+    text-align: center;
+}
+.grid-produtos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn-pedir {
+    background-color: var(--verde-detalhe);
+    color: var(--branco);
+    padding: 14px 35px;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-pedir:hover {
+    transform: scale(1.05);
+    background-color: #008735;
+}
+
+.cardapio {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.cardapio h2 {
+    text-align: center;
+    color: var(--roxo-principal);
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+.grid-produtos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+card-produto {
+  background-color: var(--branco);
+  width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-produto:hover {
+    transform: translateY(-8px);
+}
+
+.foto-produto {
+    height: auto;
+    background-color: #500a52;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.Barneypremiummonstro{
+    height: auto;
+    max-width: 650px;
+    border-radius: 4px;
+}
+
+.detalhes-produto {
+  padding: 20px;
+  text-align: center;
+  flex-grow: 1; 
+  display: flex;
+  flex-direction: column;
+}
+
+.detalhes-produto h3 {
+  color: var(--roxo-principal);
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+.detalhes-produto p {
+  color: #555555;
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 0 0 15px 0;
+}
+
+.preco {
+  color: var(--verde-detalhe);
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: auto; 
+  margin-bottom: 15px;
+}
+
+.btn-comprar {
+  background-color: var(--roxo-principal);
+  color: var(--branco);
+  border: none;
+  border-radius: 8px;
+  padding: 12px 0;
+  width: 100%;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.btn-comprar:hover {
+  opacity: 0.9;
+}
+
+.rodape{
+    background-color: #1e1e1e;
+    color: var(--branco);
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin-left: 0;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .btn-pedir {
+        font-size: 16px;
+        padding: 12px 28px;
+    }
+
+    .cardapio h2 {
+        font-size: 26px;
+        margin-bottom: 30px;
+    }
+
+    .cardapio {
+        padding: 0 20px;
+    }
+
+    .grid-produtos {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+        padding: 15px 20px;
+    }
+
+    card-produto,
+    .card-produto {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .Barneypremiummonstro {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 12px 15px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .carrinho-icone {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 40px 15px;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .hero p {
+        font-size: 15px;
+        margin-bottom: 20px;
+    }
+
+    .btn-pedir {
+        font-size: 15px;
+        padding: 10px 22px;
+    }
+
+    .cardapio {
+        margin: 30px auto;
+        padding: 0 15px;
+    }
+
+    .cardapio h2 {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
+    .grid-produtos {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        padding: 10px 15px;
+    }
+
+    card-produto,
+    .card-produto {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .detalhes-produto {
+        padding: 15px;
+    }
+
+    .detalhes-produto h3 {
+        font-size: 18px;
+    }
+
+    .detalhes-produto p {
+        font-size: 13px;
+    }
+
+    .preco {
+        font-size: 20px;
+    }
+
+    .btn-comprar {
+        font-size: 15px;
+        padding: 10px 0;
+    }
+
+    .rodape {
+        padding: 20px 15px;
+        font-size: 13px;
+        margin-top: 40px;
+    }
+}

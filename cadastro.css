@@ -1,0 +1,104 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #fcfcfc;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container-cadastro {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    border-top: 8px solid #711B65;
+}
+
+.container-cadastro h2 {
+    color: #711B65; 
+    margin-bottom: 5px;
+}
+
+.container-cadastro p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.campo {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    color: #711B65;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.campo input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.campo input:focus {
+    border-color: #00965E;
+    outline: none;
+}
+
+.botao-cadastrar {
+    background-color: #00965E;
+    color: white;
+    border: none;
+    padding: 14px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.botao-cadastrar:hover {
+    background-color: #007A4B;
+}
+
+.mensagem-sucesso {
+    margin-top: 15px;
+    color: #00965E;
+    font-weight: bold;
+    display: none;
+}
+
+.botao-voltar {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #711B65;
+    background-color: transparent;
+    border: 2px solid #711B65;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.botao-voltar:hover {
+    background-color: #711B65;
+    color: white;
+}

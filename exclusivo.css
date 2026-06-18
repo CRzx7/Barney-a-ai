@@ -1,0 +1,118 @@
+:root {
+    --roxo-principal: #6c006f;
+    --verde-detalhe: #00a843;
+    --branco: #ffffff;
+    --cinza-claro: #f4f4f4;
+    --cinza-botao: #6c757d;
+    --texto-escuro: #333333;
+}
+
+.container-central {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.card-acai {
+  width: 100%;
+  max-width: 450px;
+  font-family: 'Arial', sans-serif;
+  background-color: var(--branco);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-header {
+  background-color: var(--roxo-principal); 
+  padding: 3px;
+  height: 240px; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-img {
+  max-width: 75%; 
+  max-height: 100%; 
+  object-fit: contain; 
+}
+
+.card-body {
+  padding: 30px 25px;
+  text-align: center;
+}
+
+.subtitle {
+  color: #777777;
+  font-size: 14px;
+  margin: 0 0 6px 0;
+}
+
+.title {
+  color: var(--texto-escuro); 
+  font-size: 26px;
+  font-weight: bold;
+  margin: 0 0 15px 0;
+}
+
+.description {
+  color: #555555;
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0 0 12px 0;
+}
+
+.highlight-text {
+  color: #d11a2a; 
+  font-size: 12px;
+  font-weight: bold;
+  margin: 0 0 20px 0;
+}
+
+.price {
+  color: var(--verde-detalhe); 
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.btn-carrinho {
+  background-color: var(--verde-detalhe); 
+  color: var(--branco);
+  border: none;
+  border-radius: 6px; 
+  padding: 14px 0;
+  width: 100%;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 12px;
+  transition: background-color 0.2s;
+}
+
+.btn-carrinho:hover {
+  background-color: #008f37;
+}
+
+.btn-voltar {
+  background-color: var(--cinza-botao);
+  color: var(--branco);
+  border: none;
+  border-radius: 6px;
+  padding: 14px 0;
+  width: 100%;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-voltar:hover {
+  background-color: #5a6268;
+}
