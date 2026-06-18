@@ -6,7 +6,7 @@
     --texto-escuro: #333333;
 }
 
-.body{
+body{
     background: linear-gradient(135deg, var(--roxo-principal) 60%, var(--verde-detalhe));
     background-color: linear-gradient(135deg, var(--roxo-principal) 60%, var(--verde-detalhe));
     background-image: linear-gradient(135deg, var(--roxo-principal) 60%, var(--verde-detalhe));
